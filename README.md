@@ -21,16 +21,12 @@
 ## 💼 Experience  
 
 **Software Engineering Intern @ Orion Marketing (May 2025 – July 2025)**  
-- Automated **lead generation & email marketing** with Zoho CRM + SendGrid → 📈 improved conversions by 15%.  
+- Automated **lead generation & email marketing** with Zoho CRM + SendGrid → improved conversions by 15%.  
 - Built **A/B testing infra + performance optimizations (lazy loading, SEO best practices)** for web apps.  
 
 ---
 
-## 🚀 Projects  
-
-🔹 **Expense Tracker** – Scalable microservices backend with **Spring Boot + Kafka + MySQL** deployed on **AWS ECS**.  
-🔹 **Proxy Server (Multithreaded + LRU Cache)** – High-performance proxy using **C, pthreads, semaphores**.  
-🔹 **Parallel Merge Sort** – Optimized multithreaded C++ sort with **thread pools**, reducing runtime from 850ms → 130ms.  
+## 🚀 Projects   
 
 👉 Check them out on my [GitHub Repositories](https://github.com/Prezzy06).  
 
